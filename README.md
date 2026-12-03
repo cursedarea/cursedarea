@@ -1,10 +1,13 @@
-# cursedarea
+<div align="left">
 
-Minimalist builder. Focused on **automation**, **AI tooling**, and **clean systems**.
+### `cursedarea` — Cherry
 
-### Stack
-- **Languages:** Python, TypeScript, JavaScript, Kotlin
-- **Focus:** CLI tools, bots, backend systems, & developer utilities
+Engineering **autonomous systems**, **AI-native developer tooling**, and **high-throughput automation**.
 
----
-*"Ship fast, keep it clean."*
+```text
+focus   : distributed systems · agentic workflows · cli & security tooling
+stack   : python · typescript · kotlin · go · rust
+ethos   : minimal surface area, maximum leverage
+```
+
+</div>
