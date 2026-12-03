@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Self-Hosted Banner (100% Uptime) -->
-<img src="./banner.svg" width="100%" alt="Cherry GitHub Banner" />
+<!-- Custom Cherry Banner -->
+<img src="./banner.jpg" width="100%" alt="Cherry Banner" />
 
 <br/><br/>
 
@@ -10,8 +10,8 @@
   <a href="https://github.com/cursedarea">
     <img src="https://img.shields.io/badge/GITHUB-cursedarea-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/DISCORD-Cherry-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <a href="https://discord.com/users/gotflaw">
+    <img src="https://img.shields.io/badge/DISCORD-gotflaw-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
 </p>
 
@@ -39,8 +39,17 @@
 
 ### 🧠 About Me
 
-Engineering **autonomous systems**, **AI-native developer tooling**, and **high-throughput automation**.  
-Focused on building fast, resilient CLIs, backend architectures, and clean developer experiences.
+<table>
+  <tr>
+    <td width="160" align="center">
+      <img src="./pfp.jpg" width="140" style="border-radius: 12px;" alt="Cherry PFP" />
+    </td>
+    <td align="left">
+      Hey! I'm <b>Cherry</b> (<code>cursedarea</code>).<br/><br/>
+      I build <b>autonomous systems</b>, <b>AI-native developer tooling</b>, and <b>high-throughput automation</b>. Focused on crafting fast CLIs, clean backend architectures, and reliable software.
+    </td>
+  </tr>
+</table>
 
 <br/>
 
