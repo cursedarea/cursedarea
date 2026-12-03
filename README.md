@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:3b82f6&height=200&section=header&text=Welcome%20to%20Cherry's%20GitHub&fontSize=36&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=%3C%2F%3E%20Systems%20Architect%20%E2%80%A2%20AI%20Tooling%20%E2%80%A2%20Automation&descAlignY=58&descSize=15" width="100%" />
+<!-- Self-Hosted Banner (100% Uptime) -->
+<img src="./banner.svg" width="100%" alt="Cherry GitHub Banner" />
+
+<br/><br/>
 
 <!-- Social Badges -->
 <p>
@@ -29,14 +31,6 @@
   <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/POSTGRESQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-<br/>
-
-### 📊 Statistics
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cursedarea&theme=tokyo-night&bg_color=0d1117&color=7aa2f7&line=3b82f6&point=e6edf3&area=true&hide_border=false" width="95%" />
 </p>
 
 <br/>
